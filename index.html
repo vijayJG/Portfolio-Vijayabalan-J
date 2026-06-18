@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VJ Portfolio</title>
+<meta name="description" content="Portfolio of Vijayabalan J - Software Engineer | Cybersecurity Enthusiast. Full-stack development, networking, and security projects.">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div id="scroll-progress"><div class="track"></div><div class="arrow"><i class="fa-solid fa-arrow-right"></i></div></div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="logo">Vijayabalan<span>J</span></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="hero-tag">Open to Opportunities</span>
+      <h1>Hi, I'm <span class="highlight">Vijayabalan </span><span>J</span></h1>
+      <div class="typing-line"><span id="typing-text"></span><span class="cursor"></span></div>
+      <p class="tagline">Building scalable software solutions while developing expertise in cybersecurity, networking, and cloud technologies.</p>
+
+      <div class="hero-contact">
+        <a href="mailto:your.email@example.com"><i class="fa-solid fa-envelope"></i> vijayjayagopan@gmail.com</a>
+        <a href="tel:+10000000000"><i class="fa-solid fa-phone"></i> +91 8925381740</a>
+      </div>
+
+      <div class="hero-actions">
+        <a href="Vijayabalan_Resume..pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> Download Resume</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/vijayJG" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/vijayabalan-j-93674a250/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-ring"></div>
+      <div class="hero-photo"><img src="Vijayabalan-Photo.jpeg"  style="width:100%;height:100%;object-fit:cover;border-radius:30px;"></div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>Scroll Down</span><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title reveal">About <span>Me</span></h2>
+    <p class="section-sub reveal">A quick introduction</p>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Motivated and detail-oriented software engineering graduate with experience in full-stack development, Java, SQL, Linux, networking, and cloud fundamentals. Passionate about building secure and scalable applications while continuously learning emerging technologies.</p>
+        <p>I enjoy combining software engineering best practices with a security-first mindset from writing clean, maintainable code to identifying vulnerabilities and hardening systems against real-world threats.</p>
+        <p>Currently exploring opportunities where I can contribute to impactful products while growing my expertise in Cloud Infrastructure, Network ecurity, and Security Operations.</p>
+      </div>
+      <div class="about-info reveal">
+        <h4><i class="fa-solid fa-circle-info"></i> Quick Info</h4>
+        <ul>
+          <li><span>Location</span> <strong>Chennai, Tamil Nadu</strong></li>
+          <li><span>Languages</span> <strong>Tamil, English, German</strong></li>
+          <li><span>Career Interests</span> <strong>Software Engineering, Cybersecurity, Cloud and Networking</strong></li>
+          <li><span>Availability</span> <strong>Open to Full-time / Internship</strong></li>
+          <li><span>Email</span> <strong>vijayjayagopan@gmail.com</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:var(--bg-soft);">
+  <div class="container">
+    <h2 class="section-title reveal">My <span>Skills</span></h2>
+    <p class="section-sub reveal">Technologies and tools I work with</p>
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <h4><i class="fa-solid fa-code"></i> Programming</h4>
+        <div class="badge-row">
+          <span class="badge">Java</span><span class="badge">Python</span>
+          <span class="badge">JavaScript</span><span class="badge">SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h4><i class="fa-solid fa-globe"></i> Web Development</h4>
+        <div class="badge-row">
+          <span class="badge">HTML</span><span class="badge">CSS</span>
+          <span class="badge">Angular</span><span class="badge">REST APIs</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h4><i class="fa-solid fa-database"></i> Database</h4>
+        <div class="badge-row">
+          <span class="badge">MySQL, MongoDB</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h4><i class="fa-solid fa-desktop"></i> Operating Systems</h4>
+        <div class="badge-row">
+          <span class="badge">Linux</span><span class="badge">Windows</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h4><i class="fa-solid fa-network-wired"></i> Networking</h4>
+        <div class="badge-row">
+          <span class="badge">TCP/IP</span><span class="badge">DNS</span>
+          <span class="badge">Routing & Switching</span><span class="badge">VPN</span>
+          <span class="badge">OSI Model</span>
+        </div>
+      </div>
+
+
+
+      <div class="skill-card reveal">
+        <h4><i class="fa-solid fa-screwdriver-wrench"></i> Tools</h4>
+        <div class="badge-row">
+          <span class="badge">Git</span><span class="badge">GitHub</span>
+          <span class="badge">Wireshark</span><span class="badge">Nmap</span>
+          <span class="badge">Cisco Packet Tracer</span> <span class="badge">Docker</span>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h4><i class="fa-solid fa-comments"></i> Soft Skills</h4>
+        <div class="badge-row">
+          <span class="badge">Problem Solving</span><span class="badge">Leadership</span>
+          <span class="badge">Communication</span><span class="badge">Team Collaboration</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+    <p class="section-sub reveal">A selection of things I've built</p>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-thumb"><i class="fa-solid fa-layer-group"></i></div>
+        <div class="project-body">
+          <span class="project-cat">Full Stack Application</span>
+          <h4>Personal-Task-Manager-Application</h4>
+          <p>•Developed a Task Manager app to add, track, complete, and delete tasks.
+             •Built RESTful APIs using Spring Boot for backend services and integrated with Angular frontend.
+             •Used MySQL and Spring Data JPA for database interaction and object-relational mapping
+             •Integrated frontend and backend using HTTPClient for API calls.
+            •Utilized AI-assisted development for logic creation and code optimization</p>
+          <div class="project-tech"><span>Java - Springboot</span><span>Angular</span><span>MySQL</span><span>REST API</span></div>
+          <div class="project-links">
+            <a href="https://github.com/vijayJG/Personal-task-management-app.git" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> </a>
+          </div>
+        </div>
+      </div>
+
+    
+
+      
+  
+
+      <div class="project-card reveal">
+        <div class="project-thumb"><i class="fa-solid fa-cloud"></i></div>
+        <div class="project-body">
+          <span class="project-cat">Cloud Based Project</span>
+          <h4>Self-Hosted-Home-Server</h4>
+          <p>•Repurposed an old PC into a home server using Linux-based OS-TrueNAS and Nextcloud to build a private
+cloud storage.
+•Configured storage pools, user roles, and network access for secure and reliable data availability across devices.
+•Demonstrated practical knowledge of Linux administration and network configuration.
+•Gained hands-on experience in Linux system administration and networking.</p>
+          <div class="project-tech"><span>TrueNAS</span><span>NextCloud</span><span>Data and Storage pools, Linux Configurations</span></div>
+          <div class="project-links">
+            <a href="https://github.com/vijayJG/Selfhosted-Home-Server.git" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> </a>
+          </div>
+        </div>
+      </div>
+
+     
+
+     
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="background:var(--bg-soft);">
+  <div class="container">
+    <h2 class="section-title reveal">Work <span>Experience</span></h2>
+    <p class="section-sub reveal">My professional journey so far</p>
+    <div class="timeline">
+
+ 
+      <div class="timeline-item reveal">
+        <div class="timeline-card">
+          <div class="duration">July 2024 - August 2024</div>
+          <h4>Database Intern</h4>
+          <h5>Padaippu pvt, ltd.., · Chennai</h5>
+          <ul>
+            <li>Completed a 15-day internship at Padaippu Pvt. Ltd.., as a Database Intern, where I conducted a study
+on school domain analysis with data modeling under professional supervision.</li>
+            <li>Worked with SQL to design,
+manage, and optimize relational databases, gaining hands-on experience in data normalization, schema design,
+and database management principles relevant to academic systems.
+     </li>
+          </ul>
+        </div>
+      </div>
+ 
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <h2 class="section-title reveal">Education</h2>
+    <p class="section-sub reveal">My academic background</p>
+    <div class="edu-grid">
+
+      <div class="edu-card reveal">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h4>Bachelor of Engineering  in Computer Science and Engineering</h4>
+        <div class="inst">SRM Valliammai Engineering College</div>
+        <span class="year">2022 - 2026</span>
+        <p><strong>Relevant Coursework:</strong> Data Structures & Algorithms, Database Management Systems, Computer Networks, Operating Systems, Cybersecurity Fundamentals, Software Engineering.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" style="background:var(--bg-soft);">
+  <div class="container">
+    <h2 class="section-title reveal">Certifications</h2>
+    <p class="section-sub reveal">Professional certifications and badges</p>
+    <div class="cert-grid">
+
+      <div class="cert-card reveal">
+        <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+        <h4>AWS Certification - UDEMY</h4>
+        <p> AWS Certified Cloud Practitioner</p>
+        <a href="#" target="_blank" rel="noopener">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+        <h4>Cisco Certification</h4>
+        <p> Networking Basics</p>
+        <a href="#" target="_blank" rel="noopener">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+
+ <div class="cert-card reveal">
+    <div class="cert-icon">
+        <i class="fa-brands fa-java"></i>
+    </div>
+    <h4>Oracle Certifications</h4>
+    <p>Java Foundations Associate</p>
+    <a href="#" target="_blank" rel="noopener">
+        View Certificate
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+</div>
+
+
+
+
+   
+
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+
+<!-- LEADERSHIP & VOLUNTEERING -->
+<section id="leadership" style="background:var(--bg-soft);">
+  <div class="container">
+    <h2 class="section-title reveal">Leadership & <span>Volunteering</span></h2>
+    <p class="section-sub reveal">Beyond technical work</p>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-card">
+          <div class="duration">2022 - 2026</div>
+          <h4>Event Coordinator / Volunteer</h4>
+          <h5>Corporate Event Volunteer</h5>
+          <ul>
+            <li>Coordinated logistics for a corporate events.</li>
+            <li>Assisted in attendee management, event logistics, scheduling, and on-site operations.</li>
+            <li>Demonstrated teamwork, organizational, and problem-solving skills in dynamic event environments.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-card">
+          <div class="duration">2022-2025</div>
+          <h4>Educational Volunteer in an Institutional Center</h4>
+          <h5>Volunteering for Tutoring School Students</h5>
+          <ul>
+            <li>Tutored Physics and Chemistry to school students at an Educational Institute. Helped them understand key concepts, prepare for exams, and improve academic performance. </li>
+            <li>This experience has enhanced my communication, mentoring, and subject knowledge, while helping students gain confidence in their studies.</li>
+          </ul>
+        </div>
+      </div>
+
+      
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+    <p class="section-sub reveal">Let's connect! I'd love to hear from you</p>
+    <div class="contact-grid">
+
+      <div class="contact-info-card reveal">
+        <h3>Contact Information</h3>
+        <div class="contact-row"><i class="fa-solid fa-envelope"></i> <a href="mailto:your.email@example.com">vijayjayagopan@gmail.com</a></div>
+        <div class="contact-row"><i class="fa-solid fa-phone"></i> <a href="tel:+10000000000">+91 8925381740</a></div>
+        <div class="contact-row"><i class="fa-brands fa-linkedin-in"></i> <a href="https://www.linkedin.com/in/vijayabalan-j-93674a250/" target="_blank" rel="noopener">linkedin.com/in/vijayabalan-j</a></div>
+        <div class="contact-row"><i class="fa-brands fa-github"></i> <a href="https://github.com/vijayJG" target="_blank" rel="noopener">github.com/vijayJG</a></div>
+        
+      </div>
+
+      <form class="contact-form reveal" id="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-socials">
+      <a href="https://github.com/vijayJG" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/vijayabalan-j-93674a250/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      
+    </div>
+    <p>&copy; <span id="year"></span> Vijiayabalan J. Built with care and designed to land interviews.</p>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
